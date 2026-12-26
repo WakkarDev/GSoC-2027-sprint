@@ -1,3 +1,4 @@
 Started Day - 1
 Learned Lists and Dictonaries 
 Testing functions
+completed first PR merge on Github
