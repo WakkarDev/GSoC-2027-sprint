@@ -1,0 +1,3 @@
+Oppia foundation
+Python software foundation (psf)
+Django software foundation/wagtail
