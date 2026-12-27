@@ -1,0 +1,6 @@
+PSF GSoC 2027 Rules:
+1. Put the sub-org name in the application title on Google's website.
+2. Application must be 3 pages or less.
+3. Disclose any AI use and follow each sub-org's AI rules (no AI spam).
+4. Follow PSF's application template.
+5. Start early with "good first issue", docs, or tests.
