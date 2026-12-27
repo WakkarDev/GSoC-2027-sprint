@@ -1,13 +1,7 @@
-def get_average(numbers):
-    if len(numbers) == 0:
-        return 0
-    total = 0
-    for n in numbers:
-        total += n
-    return total / len(numbers)
+from bug_drill import get_average
 
-scores = [80, 90, 100]
-empty_scores = []
+def test_normal_scores():
+    assert get_average([80, 90, 100]) == 90.0
 
-print("Average 1:", get_average(scores))
-print("Average 2:", get_average(empty_scores))
+def test_empty_list():
+    assert get_average([]) == 0
